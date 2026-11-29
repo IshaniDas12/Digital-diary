@@ -1,0 +1,236 @@
+body {
+    background-color: #fff0f4;
+    color: #4a3b40;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 40px;
+}
+
+header{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1{
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+header p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+nav{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+nav a {
+    color: #8b5e6b;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d47b91;
+}
+
+main{
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+article {
+    background-color: #fffafb;
+    padding: 30px;
+    margin-top: 30px;
+    border: 1px solid #f2d6de;
+    border-radius: 18px;
+}
+
+article h3{
+    font-size: 24px;
+    margin-top: 0;
+}
+
+article p{
+    line-height: 1.8;
+}
+
+/* .mood {
+    color: #b06a7c;
+    font-size: 14px;
+} */
+
+.gratitude,
+.currently,
+.joy {
+    font-size: 14px;
+    color: #80656d;
+}
+
+#mood {
+    background-color: #fff7f9;
+    color: #6b4b55;
+    border: 1px solid #e8c5cf;
+    border-radius: 12px;
+    padding: 7px 12px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+label {
+    font-size: 14px;
+    color: #8b5e6b;
+}
+
+article img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 30px auto;
+    padding: 10px 10px 35px 10px;
+    background-color: #ffffff;
+    border: 1px solid #eadde1;
+    box-shadow: 0 4px 12px rgba(100, 60, 70, 0.12);
+    transform: rotate(-2deg);
+}
+
+.entry-details{
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #f0dce2;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.memory img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.memory {
+    background-color: #fffafb;
+    padding: 15px;
+    border: 1px solid #f2d6de;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(100, 60, 70, 0.08);
+}
+
+.memory p {
+    text-align: center;
+    margin: 15px 5px 5px;
+    font-size: 14px;
+    color: #80656d;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 20px;
+    color: #9b6372;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #e8c5cf;
+    padding-bottom: 3px;
+}
+
+.read-more:hover {
+    color: #d47b91;
+    border-color: #d47b91;
+}
+
+.little-things-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.little-card {
+    background-color: #fffafb;
+    padding: 25px;
+    border: 1px solid #f2d6de;
+    border-radius: 16px;
+}
+
+.little-card h3 {
+    margin-top: 0;
+    color: #8b5e6b;
+}
+
+.little-card p {
+    line-height: 1.7;
+}
+
+#entry-title {
+    width: 250px;
+    padding: 12px;
+    border: 1px solid #e8cfd5;
+    border-radius: 8px;
+    background-color: #fffafb;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#entry-content {
+    width: 400px;
+    min-height: 120px;
+    padding: 12px;
+    border: 1px solid #e8cfd5;
+    border-radius: 8px;
+    background-color: #fffafb;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box; /*means: Include the padding and border inside the specified width/height.*/
+    resize: vertical; /* this means that the user can make the writing box taller, but can't stretch it sideways and mess up your layout.*/
+}
+
+#publish-btn:hover {
+    background-color: #f7e6ea; /* backgroud colour when we hover over the button*/
+    padding: 10px 18px;
+    border: 1px solid #e8cfd5;
+    border-radius: 8px;
+    background-color: #fffafb;
+    color: #59454a;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.new-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.signature {
+    font-size: 12px;
+    font-style: italic;
+    color: #b58a99;
+    margin-top: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #9b7181;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
